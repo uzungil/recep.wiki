@@ -1,1 +1,1 @@
-Welcome to the recep wiki!
+Welcome
